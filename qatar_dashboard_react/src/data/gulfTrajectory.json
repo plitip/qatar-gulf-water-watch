@@ -1,17 +1,7 @@
 {
-  "window_end_date": "2026-12-06",
+  "window_end_date": "2026-12-08",
   "window_days": 10,
   "daily": [
-    {
-      "date": "2026-11-27",
-      "nearest_km": null,
-      "hotspot_count": 0
-    },
-    {
-      "date": "2026-11-28",
-      "nearest_km": null,
-      "hotspot_count": null
-    },
     {
       "date": "2026-11-29",
       "nearest_km": null,
@@ -51,13 +41,31 @@
       "date": "2026-12-06",
       "nearest_km": 431.2,
       "hotspot_count": 22
+    },
+    {
+      "date": "2026-12-07",
+      "nearest_km": 417.9,
+      "hotspot_count": 14
+    },
+    {
+      "date": "2026-12-08",
+      "nearest_km": null,
+      "hotspot_count": 0
     }
   ],
   "trend": {
     "verdict": "insufficient_data",
     "slope_km_per_day": null,
-    "usable_days": 2,
-    "message": "Only 2 day(s) with a measurable patch (at least 4 needed), too few to judge movement."
+    "usable_days": 3,
+    "message": "Only 3 day(s) with a measurable patch (at least 4 needed), too few to judge movement."
   },
-  "recurring_area": null
+  "recurring_area": {
+    "pixels": 2,
+    "min_days": 2,
+    "lat": 26.354,
+    "lon": 55.708,
+    "km_from_doha": 437,
+    "direction_from_doha": "east",
+    "km_from_shore": 34
+  }
 }
