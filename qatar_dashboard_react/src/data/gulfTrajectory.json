@@ -1,12 +1,7 @@
 {
-  "window_end_date": "2026-12-10",
+  "window_end_date": "2026-12-11",
   "window_days": 10,
   "daily": [
-    {
-      "date": "2026-12-01",
-      "nearest_km": null,
-      "hotspot_count": 0
-    },
     {
       "date": "2026-12-02",
       "nearest_km": null,
@@ -51,6 +46,11 @@
       "date": "2026-12-10",
       "nearest_km": 492.1,
       "hotspot_count": 8
+    },
+    {
+      "date": "2026-12-11",
+      "nearest_km": null,
+      "hotspot_count": 0
     }
   ],
   "trend": {
