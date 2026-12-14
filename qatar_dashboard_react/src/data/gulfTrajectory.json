@@ -1,12 +1,7 @@
 {
-  "window_end_date": "2026-12-12",
+  "window_end_date": "2026-12-13",
   "window_days": 10,
   "daily": [
-    {
-      "date": "2026-12-03",
-      "nearest_km": null,
-      "hotspot_count": 0
-    },
     {
       "date": "2026-12-04",
       "nearest_km": null,
@@ -51,13 +46,18 @@
       "date": "2026-12-12",
       "nearest_km": 112.7,
       "hotspot_count": 12
+    },
+    {
+      "date": "2026-12-13",
+      "nearest_km": 492.8,
+      "hotspot_count": 7
     }
   ],
   "trend": {
     "verdict": "approaching",
-    "slope_km_per_day": -29.27,
-    "usable_days": 6,
-    "message": "The nearest unusual patch moved about 29 km a day closer to Doha over 6 days."
+    "slope_km_per_day": -11.2,
+    "usable_days": 7,
+    "message": "The nearest unusual patch moved about 11 km a day closer to Doha over 7 days."
   },
   "recurring_area": null
 }
