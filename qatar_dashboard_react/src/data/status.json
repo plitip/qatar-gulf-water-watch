@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-16T16:26:51Z",
+  "last_run_utc": "2026-12-17T12:01:14Z",
   "steps": {
     "intake check": true,
     "Gulf scan": false,
@@ -16,13 +16,19 @@
     }
   },
   "gulf": null,
-  "flags_total": 13,
+  "flags_total": 14,
   "flags_by_review": {
-    "not reviewed": 13,
+    "not reviewed": 14,
     "likely real": 0,
     "false alarm": 0
   },
   "recent_flags": [
+    {
+      "flagged_on": "2026-12-17",
+      "source": "gulf trajectory",
+      "message": "The nearest unusual patch moved about 38 km a day closer to Doha over 4 days.",
+      "review": "not reviewed"
+    },
     {
       "flagged_on": "2026-12-16",
       "source": "gulf trajectory",
