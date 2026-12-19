@@ -6,6 +6,12 @@
     "review": "not reviewed"
   },
   {
+    "flagged_on": "2026-12-17",
+    "source": "gulf trajectory",
+    "message": "The nearest unusual patch moved about 45 km a day closer to Doha over 5 days.",
+    "review": "not reviewed"
+  },
+  {
     "flagged_on": "2026-12-16",
     "source": "gulf trajectory",
     "message": "The nearest unusual patch moved about 19 km a day closer to Doha over 5 days.",
