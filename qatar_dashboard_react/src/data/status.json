@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-19T11:11:33Z",
+  "last_run_utc": "2026-12-20T11:19:47Z",
   "steps": {
     "intake check": true,
     "Gulf scan": true,
@@ -8,25 +8,31 @@
     "recent maps": true
   },
   "intake": {
-    "scene_date": "2026-12-17",
+    "scene_date": "2026-12-18",
     "readings": {
       "Ras Laffan": 1.18,
-      "Ras Abu Fontas": 1.57,
-      "Umm Al Houl": 2.05
+      "Ras Abu Fontas": 1.56,
+      "Umm Al Houl": 2.02
     }
   },
   "gulf": {
-    "scene_date": "2026-12-17",
+    "scene_date": "2026-12-18",
     "hotspot_count": 0,
     "nearest_km": null
   },
-  "flags_total": 16,
+  "flags_total": 17,
   "flags_by_review": {
-    "not reviewed": 16,
+    "not reviewed": 17,
     "likely real": 0,
     "false alarm": 0
   },
   "recent_flags": [
+    {
+      "flagged_on": "2026-12-18",
+      "source": "gulf trajectory",
+      "message": "The nearest unusual patch moved about 45 km a day closer to Doha over 5 days.",
+      "review": "not reviewed"
+    },
     {
       "flagged_on": "2026-12-17",
       "source": "gulf trajectory",
