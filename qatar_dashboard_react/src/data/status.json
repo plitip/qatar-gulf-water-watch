@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-30T13:19:32Z",
+  "last_run_utc": "2026-12-31T13:37:49Z",
   "steps": {
     "intake check": true,
     "Gulf scan": true,
@@ -8,17 +8,17 @@
     "recent maps": true
   },
   "intake": {
-    "scene_date": "2026-12-28",
+    "scene_date": "2026-12-29",
     "readings": {
-      "Ras Laffan": 0.88,
-      "Ras Abu Fontas": 0.92,
-      "Umm Al Houl": 0.99
+      "Ras Laffan": 0.78,
+      "Ras Abu Fontas": 1.26,
+      "Umm Al Houl": 1.57
     }
   },
   "gulf": {
-    "scene_date": "2026-12-28",
-    "hotspot_count": 45,
-    "nearest_km": 290.9
+    "scene_date": "2026-12-29",
+    "hotspot_count": 7,
+    "nearest_km": 521.0
   },
   "flags_total": 18,
   "flags_by_review": {
